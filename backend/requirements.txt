@@ -1,0 +1,50 @@
+# Base packages
+python-dotenv==1.0.0
+pydantic>=2.11.3,<3.0.0
+typing-extensions>=4.13.2,<5.0.0
+python-multipart==0.0.6
+requests==2.31.0
+
+# FastAPI
+fastapi==0.109.2
+uvicorn==0.27.1
+
+# API Clients
+newsapi-python==0.2.7
+httpx>=0.28.1,<1.0.0
+
+# Google and LLM
+google-genai==1.7.0
+google-ai-generativelanguage==0.6.15
+google-api-python-client==2.168.0
+google-auth-httplib2>=0.1.0
+google-auth-oauthlib>=0.7.0
+google-auth>=1.0.0,<3.0.0
+
+# Async support
+aiohttp>=3.9.0
+
+# RAG Components
+langchain==0.3.24
+langchain-core==0.3.56
+langchain-google-genai==2.0.10
+langsmith==0.3.37
+langchain-text-splitters==0.3.8
+sentence-transformers==2.2.2
+# Note: Install faiss-cpu via conda: conda install -c pytorch faiss-cpu
+markdown==3.5
+
+# HTML/Report Generation
+jinja2==3.1.2
+weasyprint==60.2  # For PDF generation from HTML
+
+# Optional dependencies (not required for core functionality)
+# openai==1.3.0
+# psycopg2-binary==2.9.9
+# sqlalchemy==2.0.23
+# bcrypt==4.0.1
+# pydantic-settings==2.1.0
+# python-jose==3.3.0
+# passlib==1.7.4
+# redis==5.0.1
+# celery==5.3.4 
